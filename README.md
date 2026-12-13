@@ -1,5 +1,21 @@
 # MPLPB Image
 
+## Start here and how this tool fits
+
+**Use this for:** Keep images with evidence about their origin. Signed image pages, provenance evidence and human attestation.
+
+**Start here:** [Read setup and examples below](#readme). Example: Inspect an image page and its origin evidence; unknown origin must remain unknown.
+
+**Requires:** Python and a local image corpus. Optional studio generation has its own provider/API requirements; follow the repository guide.
+
+**Relationship to Combined MPLPB:** An earlier independently runnable implementation is preserved in Combined under parts/image/. Image evidence and attestation rules are distinct from ordinary text-answer support.
+
+[Combined MPLPB](https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages) · [This tool in Nabu](https://nabu-observation-index.games-inc-5395.chatgpt.site/projects/mplpb-image-a-signed-retrieval-bounded-wall-for-generated-and-captured-pictures/) · [Choose a tool by task](https://nabu-observation-index.games-inc-5395.chatgpt.site/tools/)
+
+Choose this entry with its own prerequisites, version and evidence. Catalog links
+do not make every feature a dependency of Combined or transfer test results
+between products.
+
 Document ID: MPLPB-IMAGE-016 v2
 
 A local image wall where every picture is a signed **MPLPB page** that says
