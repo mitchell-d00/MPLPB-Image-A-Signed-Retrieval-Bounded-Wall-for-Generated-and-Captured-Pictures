@@ -89,7 +89,5 @@ and whether anyone changed the record afterwards.
 
 ## Licence
 
-MIT code. CC BY 4.0 intended for the paper. `mplpb_image/ed25519.py` is carried
-unchanged from Networked MPLPB (same author, MIT).
+Original project material is available under the [MIT License](LICENSE). Third-party material retains its own notices. See [license scope and retained grants](LICENSE_SCOPE.md).
 
-Mitchell D. McPhetridge · September 2026
